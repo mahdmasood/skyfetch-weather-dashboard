@@ -154,3 +154,50 @@ body {
         grid-template-columns: repeat(2, 1fr);
     }
 }
+.recent-searches-section {
+    margin: 20px 0;
+    display: none;
+}
+
+.recent-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+#recent-searches-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+.recent-search-btn {
+    padding: 8px 16px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    background: rgba(255,255,255,0.3);
+    color: white;
+    transition: 0.3s;
+}
+
+.recent-search-btn:hover {
+    background: #667eea;
+    transform: translateY(-2px);
+}
+
+.clear-history-btn {
+    font-size: 0.8rem;
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    background: rgba(255,0,0,0.2);
+    color: white;
+}
+
+.clear-history-btn:hover {
+    background: red;
+}
